@@ -1,1 +1,3 @@
-![GIF](https://raw.githubusercontent.com/b4ursse1f/gif/refs/heads/main/ScreenRecording_11-09-202622-54-46_1-ezgif.com-video-to-gif-converter%202.gif)
+<p align="center">
+  <img src="./DDFF4E4F-6086-4B22-B8C5-D0145A21469E.GIF" width="600" />
+</p>
